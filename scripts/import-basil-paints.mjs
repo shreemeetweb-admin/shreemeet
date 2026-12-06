@@ -76,90 +76,128 @@ const SUBCATEGORIES = [
 ];
 
 const PRODUCTS = [
+  // Distemper (2)
+  {
+    id: "prod-basil-santoor",
+    slug: "basil-paints-santoor",
+    sku: "BASIL-DT-SANTOOR",
+    product_name: "Santoor",
+    subtitle: "Acrylic Distemper",
+    subcategory: "distemper",
+    subcategory_id: "sub-distemper",
+    product_type: "Distemper",
+    finish: "Acrylic Matte",
+    description: "Acrylic distemper from Basil's Distemper range, supplied in a bucket with a yellow-green and red pack design.",
+    badge: "DISTEMPER",
+    badge_tone: "default",
+    specs_extra: {},
+  },
+  {
+    id: "prod-basil-super-star",
+    slug: "basil-paints-super-star",
+    sku: "BASIL-DT-SUPER-STAR",
+    product_name: "Super Star",
+    subtitle: "Distemper",
+    subcategory: "distemper",
+    subcategory_id: "sub-distemper",
+    product_type: "Distemper",
+    finish: "Acrylic Matte",
+    description: "Distemper (pack marked Super Star Acrylic Distemper) from Basil's Distemper range, with a yellow star-themed pack design.",
+    badge: "DISTEMPER",
+    badge_tone: "default",
+    specs_extra: { dpl: "Rs 682 @ 20 kg" },
+  },
+
   // Interior Emulsion (6)
   {
     id: "prod-basil-awesome-shine",
     slug: "basil-paints-awesome-shine",
     sku: "BASIL-IE-AWESOME-SHINE",
-    product_name: "AWESOME SHINE",
+    product_name: "Awesome Shine",
     subtitle: "Luxury Emulsion",
     subcategory: "interior-emulsion",
     subcategory_id: "sub-interior-emulsion",
     product_type: "Interior Emulsion",
     finish: "High Sheen",
-    description: "High-sheen luxury interior emulsion formulated for rich colour depth, smooth finish, and long-lasting washability on interior walls.",
+    description: "Luxury interior emulsion in the Awesome series, in the green-pack Shine variant.",
     badge: "LUXURY",
     badge_tone: "premium",
+    specs_extra: { series: "Awesome" },
   },
   {
     id: "prod-basil-awesome-matte",
     slug: "basil-paints-awesome-matte",
     sku: "BASIL-IE-AWESOME-MATTE",
-    product_name: "AWESOME MATTE",
+    product_name: "Awesome Matte",
     subtitle: "Luxury Emulsion",
     subcategory: "interior-emulsion",
     subcategory_id: "sub-interior-emulsion",
     product_type: "Interior Emulsion",
     finish: "Smooth Matte",
-    description: "Smooth matte luxury interior emulsion delivering an elegant non-reflective finish with superior coverage and stain resistance.",
+    description: "Luxury interior emulsion in the Awesome series, in the blue-pack Matte variant.",
     badge: "LUXURY",
     badge_tone: "premium",
+    specs_extra: { series: "Awesome" },
   },
   {
     id: "prod-basil-awesome",
     slug: "basil-paints-awesome",
     sku: "BASIL-IE-AWESOME",
-    product_name: "AWESOME",
+    product_name: "Awesome",
     subtitle: "Luxury Emulsion",
     subcategory: "interior-emulsion",
     subcategory_id: "sub-interior-emulsion",
     product_type: "Interior Emulsion",
     finish: "Luxury Finish",
-    description: "Premium luxury interior emulsion offering vibrant shade retention, velvety smoothness, and durable everyday protection.",
+    description: "Luxury interior emulsion in the Awesome series, in the pink-pack standard variant.",
     badge: "LUXURY",
     badge_tone: "premium",
+    specs_extra: { series: "Awesome" },
   },
   {
     id: "prod-basil-super-smart",
     slug: "basil-paints-super-smart",
     sku: "BASIL-IE-SUPER-SMART",
-    product_name: "SUPER SMART",
+    product_name: "Super Smart",
     subtitle: "Emulsion",
     subcategory: "interior-emulsion",
     subcategory_id: "sub-interior-emulsion",
     product_type: "Interior Emulsion",
     finish: "Smooth Sheen",
-    description: "Smooth interior emulsion engineered for bright indoor spaces with dependable hiding power and easy maintenance.",
-    badge: "INTERIOR",
-    badge_tone: "default",
+    description: "Premium interior emulsion in Basil's Exquisite range, with a purple pack.",
+    badge: "EXQUISITE",
+    badge_tone: "premium",
+    specs_extra: { range: "Exquisite", dpl: "Rs 2,495 @ 20 L", pack_label: "Exquisite Super Smart Premium Interior Emulsion" },
   },
   {
     id: "prod-basil-super",
     slug: "basil-paints-super",
     sku: "BASIL-IE-SUPER",
-    product_name: "SUPER",
+    product_name: "Super",
     subtitle: "Acrylic Emulsion",
     subcategory: "interior-emulsion",
     subcategory_id: "sub-interior-emulsion",
     product_type: "Interior Emulsion",
     finish: "Acrylic Smooth",
-    description: "Acrylic interior emulsion providing clean, uniform wall coverage and reliable durability for residential and commercial interiors.",
+    description: "Acrylic interior emulsion (pack marked Super Acrylic Emulsion) with a teal and green roller design.",
     badge: "INTERIOR",
     badge_tone: "default",
+    specs_extra: {},
   },
   {
     id: "prod-basil-pride",
     slug: "basil-paints-pride",
     sku: "BASIL-IE-PRIDE",
-    product_name: "PRIDE",
+    product_name: "Pride",
     subtitle: "Acrylic Emulsion",
     subcategory: "interior-emulsion",
     subcategory_id: "sub-interior-emulsion",
     product_type: "Interior Emulsion",
     finish: "Acrylic Matte",
-    description: "Value-driven acrylic interior emulsion offering neat finish, good opacity, and consistent colour performance.",
-    badge: "INTERIOR",
+    description: "Acrylic interior emulsion in Basil's Exquisite range, with a red-pink pack.",
+    badge: "EXQUISITE",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite Pride Interior Emulsion" },
   },
 
   // Exterior Emulsion (7)
@@ -167,99 +205,106 @@ const PRODUCTS = [
     id: "prod-basil-sp-exterior-emulsion",
     slug: "basil-paints-sp-exterior-emulsion",
     sku: "BASIL-EE-SP",
-    product_name: "S&P Exterior Emulsion",
-    subtitle: "Smart & Protect Water Based PU Emulsion",
+    product_name: "S&P (Smart & Protect)",
+    subtitle: "Water Based PU Emulsion",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "PU Weatherproof",
-    description: "Smart & Protect water-based polyurethane-fortified exterior emulsion built for extreme UV, rain, and dust resistance.",
+    description: "Water-based polyurethane (PU) exterior emulsion branded Smart and Protect, with a light grey-pink pack.",
     badge: "PU SHIELD",
     badge_tone: "premium",
+    specs_extra: {},
   },
   {
     id: "prod-basil-eco",
     slug: "basil-paints-eco",
     sku: "BASIL-EE-ECO",
-    product_name: "ECO",
+    product_name: "Eco",
     subtitle: "Acrylic Emulsion High Sheen",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "High Sheen",
-    description: "High-sheen acrylic exterior emulsion delivering rich facade brilliance, anti-algal protection, and lasting weather resistance.",
+    description: "High-sheen acrylic emulsion in Basil's Exquisite range, with a dark brown and gold pack.",
     badge: "HIGH SHEEN",
     badge_tone: "premium",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite Eco High Sheen Emulsion, Exterior & Interior" },
   },
   {
     id: "prod-basil-topper",
     slug: "basil-paints-topper",
     sku: "BASIL-EE-TOPPER",
-    product_name: "TOPPER",
+    product_name: "Topper",
     subtitle: "Weatherproof Exterior Emulsion",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "Weatherproof",
-    description: "Weatherproof exterior emulsion engineered to shield exterior masonry against monsoon moisture, peeling, and sun fading.",
-    badge: "EXTERIOR",
-    badge_tone: "default",
+    description: "Weatherproof exterior emulsion in Basil's Exquisite range, with a black and navy pack.",
+    badge: "EXQUISITE",
+    badge_tone: "premium",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite Topper Luxury Emulsion, Exterior & Interior" },
   },
   {
     id: "prod-basil-vpearl",
     slug: "basil-paints-vpearl",
     sku: "BASIL-EE-VPEARL",
-    product_name: "VPEARL",
+    product_name: "VPearl",
     subtitle: "Weatherproof Exterior Emulsion",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "Pearl Sheen",
-    description: "Weatherproof exterior emulsion with a subtle pearl finish that resists dirt pickup and harsh outdoor climates.",
+    description: "Weatherproof exterior emulsion in Basil's Exquisite range, with an orange pack.",
     badge: "EXTERIOR",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite V-Pearl Exterior Emulsion" },
   },
   {
     id: "prod-basil-vsmart",
     slug: "basil-paints-vsmart",
     sku: "BASIL-EE-VSMART",
-    product_name: "VSMART",
+    product_name: "VSmart",
     subtitle: "Exterior Emulsion",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "Smooth Exterior",
-    description: "Dependable exterior emulsion offering bright colour retention and balanced protection against outdoor weathering.",
+    description: "Exterior emulsion (pack marked V Smart Exterior Emulsion) with a pink pack and green accent.",
     badge: "EXTERIOR",
     badge_tone: "default",
+    specs_extra: {},
   },
   {
     id: "prod-basil-vshine",
     slug: "basil-paints-vshine",
     sku: "BASIL-EE-VSHINE",
-    product_name: "VSHINE",
+    product_name: "VShine",
     subtitle: "Exterior Emulsion",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "Sheen",
-    description: "Exterior emulsion formulated for a clean sheen finish with strong adhesion on exterior plaster and concrete surfaces.",
+    description: "Exterior emulsion (pack marked V Shine Exterior Emulsion) with an orange pack and green accent.",
     badge: "EXTERIOR",
     badge_tone: "default",
+    specs_extra: {},
   },
   {
     id: "prod-basil-power",
     slug: "basil-paints-power",
     sku: "BASIL-EE-POWER",
-    product_name: "POWER",
+    product_name: "Power",
     subtitle: "Exterior Emulsion",
     subcategory: "exterior-emulsion",
     subcategory_id: "sub-exterior-emulsion",
     product_type: "Exterior Emulsion",
     finish: "Matte Exterior",
-    description: "Economical exterior emulsion delivering reliable outdoor wall coverage and protection against everyday weather exposure.",
-    badge: "EXTERIOR",
+    description: "Exterior emulsion in Basil's Exquisite range, with a blue and yellow pack.",
+    badge: "EXQUISITE",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite Power Exterior Emulsion" },
   },
 
   // Primer (7)
@@ -267,129 +312,106 @@ const PRODUCTS = [
     id: "prod-basil-sp-primer",
     slug: "basil-paints-sp-primer",
     sku: "BASIL-PR-SP",
-    product_name: "S&P Primer",
+    product_name: "S&P (Primer)",
     subtitle: "PU Based Exterior & Interior Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "PU Basecoat",
-    description: "Polyurethane-based exterior and interior primer providing high alkali resistance, deep penetration, and superior topcoat adhesion.",
+    description: "Polyurethane-based primer for both exterior and interior surfaces, with a pink-red pack.",
     badge: "PU PRIMER",
     badge_tone: "premium",
+    specs_extra: {},
   },
   {
     id: "prod-basil-super-xt",
     slug: "basil-paints-super-xt",
     sku: "BASIL-PR-SUPER-XT",
-    product_name: "SUPER-XT",
+    product_name: "Super-XT",
     subtitle: "Exterior Water Based Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "Matte Basecoat",
-    description: "Exterior water-based primer engineered to seal porous exterior masonry and enhance durability of weatherproof topcoats.",
+    description: "Water-based primer for exterior surfaces, with an orange and blue pack.",
     badge: "PRIMER",
     badge_tone: "default",
+    specs_extra: {},
   },
   {
     id: "prod-basil-true-bond",
     slug: "basil-paints-true-bond",
     sku: "BASIL-PR-TRUE-BOND",
-    product_name: "TRUE BOND",
+    product_name: "True Bond",
     subtitle: "Exterior & Interior Water Based Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "Matte Basecoat",
-    description: "Dual-purpose exterior and interior water-based primer delivering strong bonding and uniform surface sealing.",
-    badge: "PRIMER",
+    description: "Water-based primer for exterior and interior use, with a dark red pack.",
+    badge: "EXQUISITE",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", dpl: "Rs 1,454 @ 20 L", pack_label: "Exquisite Truebond Premium Water Based Primer" },
   },
   {
     id: "prod-basil-u-coat",
     slug: "basil-paints-u-coat",
     sku: "BASIL-PR-U-COAT",
-    product_name: "U-COAT",
+    product_name: "U-Coat",
     subtitle: "Exterior & Interior Water Based Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "Matte Basecoat",
-    description: "Water-based exterior and interior primer formulated for high opacity, easy brushability, and reduced topcoat consumption.",
-    badge: "PRIMER",
+    description: "Water-based primer for exterior and interior use, with an orange pack.",
+    badge: "EXQUISITE",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite U-Coat Water Based Primer" },
   },
   {
     id: "prod-basil-golden",
     slug: "basil-paints-golden",
     sku: "BASIL-PR-GOLDEN",
-    product_name: "GOLDEN",
+    product_name: "Golden",
     subtitle: "Exterior & Interior Water Based Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "Matte Basecoat",
-    description: "Versatile exterior and interior water-based primer offering smooth sealing and dependable alkali protection.",
+    description: "Water-based primer for exterior and interior use, with a white and teal pack with gold stripes.",
     badge: "PRIMER",
     badge_tone: "default",
+    specs_extra: {},
   },
   {
     id: "prod-basil-plus",
     slug: "basil-paints-plus",
     sku: "BASIL-PR-PLUS",
-    product_name: "PLUS",
+    product_name: "Plus",
     subtitle: "Water Based Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "Matte Basecoat",
-    description: "Interior water-based primer designed to prepare plastered walls with even absorption before emulsion application.",
-    badge: "PRIMER",
+    description: "Water-based primer in Basil's Exquisite range, with a green pack.",
+    badge: "EXQUISITE",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", dpl: "Rs 965 @ 20 L", pack_label: "Exquisite Plus Water Based Primer" },
   },
   {
     id: "prod-basil-star",
     slug: "basil-paints-star",
     sku: "BASIL-PR-STAR",
-    product_name: "STAR",
+    product_name: "Star",
     subtitle: "Primer",
     subcategory: "primer",
     subcategory_id: "sub-primer",
     product_type: "Primer",
     finish: "Matte Basecoat",
-    description: "Standard exterior and interior primer providing reliable base preparation for acrylic emulsions and distempers.",
+    description: "Primer for exterior and interior surfaces, with a red, white and navy pack.",
     badge: "PRIMER",
     badge_tone: "default",
-  },
-
-  // Distemper (2)
-  {
-    id: "prod-basil-santoor",
-    slug: "basil-paints-santoor",
-    sku: "BASIL-DT-SANTOOR",
-    product_name: "SANTOOR",
-    subtitle: "Acrylic Distemper",
-    subcategory: "distemper",
-    subcategory_id: "sub-distemper",
-    product_type: "Distemper",
-    finish: "Matte Acrylic",
-    description: "Washable acrylic distemper offering smooth matte aesthetics, good whiteness, and durable interior wall performance.",
-    badge: "DISTEMPER",
-    badge_tone: "default",
-  },
-  {
-    id: "prod-basil-super-star",
-    slug: "basil-paints-super-star",
-    sku: "BASIL-DT-SUPER-STAR",
-    product_name: "SUPER STAR",
-    subtitle: "Distemper",
-    subcategory: "distemper",
-    subcategory_id: "sub-distemper",
-    product_type: "Distemper",
-    finish: "Matte",
-    description: "Economical interior distemper formulated for clean matte coverage across plastered ceilings and interior walls.",
-    badge: "DISTEMPER",
-    badge_tone: "default",
+    specs_extra: { pack_label: "Star Exterior & Interior Primer" },
   },
 
   // Waterproofing (1)
@@ -397,15 +419,16 @@ const PRODUCTS = [
     id: "prod-basil-damp-protect",
     slug: "basil-paints-damp-protect",
     sku: "BASIL-WP-DAMP-PROTECT",
-    product_name: "DAMP PROTECT",
+    product_name: "Damp Protect",
     subtitle: "Waterproofing Solution",
     subcategory: "waterproofing",
     subcategory_id: "sub-waterproofing",
     product_type: "Waterproofing",
     finish: "Elastomeric Membrane",
-    description: "Fibre-reinforced elastomeric waterproofing solution for terraces, roofs, and damp-prone exterior walls to prevent seepage and efflorescence.",
+    description: "Waterproofing solution for damp protection, with a teal pack.",
     badge: "WATERPROOF",
     badge_tone: "premium",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite Damp Protect" },
   },
 
   // Putty (3)
@@ -413,45 +436,56 @@ const PRODUCTS = [
     id: "prod-basil-ultra",
     slug: "basil-paints-ultra",
     sku: "BASIL-PT-ULTRA",
-    product_name: "ULTRA",
+    product_name: "Ultra",
     subtitle: "Exterior & Interior Cement Based Putty",
     subcategory: "putty",
     subcategory_id: "sub-putty",
     product_type: "Putty",
     finish: "Ultra Smooth",
-    description: "White cement-based exterior and interior wall putty delivering a strong, water-resistant, ultra-smooth base before painting.",
+    description: "Cement-based wall putty for exterior and interior walls, in a teal and white bag.",
     badge: "PUTTY",
     badge_tone: "default",
+    specs_extra: { packaging: "Bag" },
   },
   {
     id: "prod-basil-anvi",
     slug: "basil-paints-anvi",
     sku: "BASIL-PT-ANVI",
-    product_name: "ANVI",
+    product_name: "Anvi",
     subtitle: "Rustic Texture Putty",
     subcategory: "putty",
     subcategory_id: "sub-putty",
     product_type: "Putty",
     finish: "Rustic Texture",
-    description: "Exterior and interior rustic texture putty crafted for architectural feature walls with durable Weather-resistant relief patterns.",
+    description: "Rustic-texture putty in a white bag with a red and blue pattern.",
     badge: "TEXTURE",
     badge_tone: "premium",
+    specs_extra: { packaging: "Bag" },
   },
   {
     id: "prod-basil-polymer-putty",
     slug: "basil-paints-polymer-putty",
     sku: "BASIL-PT-POLYMER",
-    product_name: "POLYMER PUTTY",
-    subtitle: "Acrylic Wall Putty",
+    product_name: "Polymer Putty",
+    subtitle: "Polymer Putty",
     subcategory: "putty",
     subcategory_id: "sub-putty",
     product_type: "Putty",
     finish: "Silky Smooth",
-    description: "Ready-to-use interior acrylic polymer wall putty providing superior adhesion, pinhole filling, and a silky smooth substrate.",
-    badge: "PUTTY",
+    description: "Polymer putty in Basil's Exquisite range, with a dark green bucket.",
+    badge: "EXQUISITE",
     badge_tone: "default",
+    specs_extra: { range: "Exquisite", pack_label: "Exquisite Polymer Putty" },
   },
 ];
+
+function resolveLocalImage(slug) {
+  const png = path.join(IMAGE_DIR, `${slug}.png`);
+  if (fs.existsSync(png)) return { filePath: png, ext: "png", contentType: "image/png" };
+  const jpg = path.join(IMAGE_DIR, `${slug}.jpg`);
+  if (fs.existsSync(jpg)) return { filePath: jpg, ext: "jpg", contentType: "image/jpeg" };
+  throw new Error(`Missing extracted image for ${slug} in ${IMAGE_DIR}`);
+}
 
 async function getBucketUsageBytes(prefix = "") {
   let total = 0;
@@ -468,16 +502,13 @@ async function getBucketUsageBytes(prefix = "") {
 }
 
 async function main() {
-  console.log(`Starting Basil Paints import (${PRODUCTS.length} products)...`);
+  console.log(`Starting clean Basil Paints import (${PRODUCTS.length} products)...`);
 
   // 1. Check storage quota
   const currentBytes = await getBucketUsageBytes();
   let uploadBytes = 0;
   for (const p of PRODUCTS) {
-    const filePath = path.join(IMAGE_DIR, `${p.slug}.png`);
-    if (!fs.existsSync(filePath)) {
-      throw new Error(`Missing cropped image: ${filePath}`);
-    }
+    const { filePath } = resolveLocalImage(p.slug);
     uploadBytes += fs.statSync(filePath).size;
   }
   console.log(
@@ -487,7 +518,29 @@ async function main() {
     throw new Error("Storage quota exceeded!");
   }
 
-  // 2. Ensure Brand + Division + 6 Subcategories exist
+  // 2. Clear ALL existing Basil Paints product rows (prevent any duplicates from earlier imports/PDF uploads)
+  const { data: oldBasilRows, error: findErr } = await supabase
+    .from("products")
+    .select("id")
+    .or("brand_id.eq.brand-basil-paints,company_name.ilike.%basil%");
+  if (findErr) throw new Error(`Failed querying existing Basil rows: ${findErr.message}`);
+
+  if (oldBasilRows && oldBasilRows.length > 0) {
+    const oldIds = oldBasilRows.map((r) => r.id);
+    const { error: delErr } = await supabase.from("products").delete().in("id", oldIds);
+    if (delErr) throw new Error(`Failed deleting old Basil rows: ${delErr.message}`);
+    console.log(`Cleared ${oldIds.length} existing Basil Paints product rows from public.products.`);
+  }
+
+  // Clear ALL existing files in storage basil-paints/ folder
+  const { data: existingFiles } = await supabase.storage.from(BUCKET).list("basil-paints", { limit: 500 });
+  const toRemove = (existingFiles ?? []).filter((f) => f.id !== null).map((f) => `basil-paints/${f.name}`);
+  if (toRemove.length > 0) {
+    await supabase.storage.from(BUCKET).remove(toRemove);
+    console.log(`Cleared ${toRemove.length} old files from storage basil-paints/.`);
+  }
+
+  // 3. Ensure Brand + Division + 6 Subcategories exist
   const { error: brandErr } = await supabase.from("brands").upsert(
     { id: "brand-basil-paints", slug: "basil-paints", name: "Basil Paints" },
     { onConflict: "id" },
@@ -514,26 +567,17 @@ async function main() {
   if (subErr) throw new Error(`Subcategories upsert failed: ${subErr.message}`);
   console.log("Brand, division, and 6 subcategories upserted.");
 
-  // 3. Remove old .webp files if any, then upload 26 PNGs and build product rows
-  const { data: existingFiles } = await supabase.storage.from(BUCKET).list("basil-paints", { limit: 100 });
-  const oldWebps = (existingFiles ?? [])
-    .filter((f) => f.name.endsWith(".webp"))
-    .map((f) => `basil-paints/${f.name}`);
-  if (oldWebps.length > 0) {
-    await supabase.storage.from(BUCKET).remove(oldWebps);
-    console.log(`Removed ${oldWebps.length} old .webp files from storage.`);
-  }
-
+  // 4. Upload 26 images and insert 26 fresh products
   const productRows = [];
   for (const p of PRODUCTS) {
-    const filePath = path.join(IMAGE_DIR, `${p.slug}.png`);
+    const { filePath, ext, contentType } = resolveLocalImage(p.slug);
     const fileBuffer = fs.readFileSync(filePath);
-    const storagePath = `basil-paints/${p.slug}.png`;
+    const storagePath = `basil-paints/${p.slug}.${ext}`;
 
     const { error: upErr } = await supabase.storage
       .from(BUCKET)
       .upload(storagePath, fileBuffer, {
-        contentType: "image/png",
+        contentType,
         upsert: true,
         cacheControl: "31536000",
       });
@@ -571,29 +615,28 @@ async function main() {
         category: p.product_type,
         variant: p.subtitle,
         finish: p.finish,
+        ...p.specs_extra,
       },
       visibility: "published",
     });
   }
 
-  // 4. Upsert all 26 products idempotently (no duplicates)
   const { error: prodErr } = await supabase
     .from("products")
     .upsert(productRows, { onConflict: "id" });
   if (prodErr) throw new Error(`Products upsert failed: ${prodErr.message}`);
-  console.log(`Upserted ${productRows.length} Basil Paints products into public.products.`);
+  console.log(`Inserted ${productRows.length} fresh Basil Paints products into public.products.`);
 
-  // 5. Verify all 26 DB records & public image URLs
+  // 5. Verify zero duplicates and 26/26 HTTP 200 URLs
   const { data: verifyRows, error: verErr } = await supabase
     .from("products")
     .select("id, product_name, subcategory, image_url, visibility")
-    .eq("brand_id", "brand-basil-paints")
-    .eq("category_id", "cat-paints-emulsions");
+    .or("brand_id.eq.brand-basil-paints,company_name.ilike.%basil%");
   if (verErr) throw new Error(`Verification query failed: ${verErr.message}`);
 
-  console.log(`DB verification: found ${verifyRows.length} rows under brand-basil-paints.`);
+  console.log(`DB verification: found exactly ${verifyRows.length} total Basil rows.`);
   if (verifyRows.length !== 26) {
-    throw new Error(`Expected 26 DB rows, found ${verifyRows.length}`);
+    throw new Error(`Expected exactly 26 Basil rows, found ${verifyRows.length}`);
   }
 
   let okUrls = 0;
@@ -605,7 +648,7 @@ async function main() {
     okUrls++;
   }
   console.log(`Image URL verification: ${okUrls}/${verifyRows.length} returned HTTP 200.`);
-  console.log("ALL 26 BASIL PAINTS PRODUCTS IMPORTED AND VERIFIED SUCCESSFULLY.");
+  console.log("ALL 26 BASIL PAINTS PRODUCTS CLEANED, IMPORTED, AND VERIFIED.");
 }
 
 main().catch((err) => {

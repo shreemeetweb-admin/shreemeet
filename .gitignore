@@ -29,6 +29,14 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log
+
+# local databases & temp scratch
+*.db
+*.sqlite
+*.sqlite3
+tmp/
+scratch/
 
 # env files (can opt-in for committing if needed)
 .env*

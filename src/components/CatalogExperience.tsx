@@ -51,11 +51,11 @@ const DEFAULT_CATEGORIES: MainCategoryMeta[] = [
     name: "Tiles",
     description: "Porcelain Slabs, GVT, Moroccan & Designer Floor/Wall Tiles",
     backdropUrl: "/images/covers/tiles-cover.jpg",
-    count: 19,
-    brands: ["BEJ Ceramic"],
+    count: 62,
+    brands: ["Kajaria", "BEJ Ceramic"],
     subcategories: [
       { id: "sub-porcelain-slabs", slug: "porcelain-slabs", name: "Porcelain Slabs", description: "", count: 0, brands: [] },
-      { id: "sub-floor-wall-tiles", slug: "floor-wall-tiles", name: "Floor & Wall Tiles", description: "", count: 0, brands: [] },
+      { id: "sub-floor-wall-tiles", slug: "floor-wall-tiles", name: "Floor & Wall Tiles", description: "", count: 43, brands: ["Kajaria"] },
       { id: "sub-designer-tiles", slug: "designer-moroccan-tiles", name: "Designer & Moroccan Tiles", description: "", count: 19, brands: ["BEJ Ceramic"] },
     ],
   },
@@ -958,14 +958,20 @@ export function CatalogExperience({
       <footer className="border-t border-outline-variant bg-surface-container-low py-gutter-lg px-gutter-md lg:px-page-margin">
         <div className="max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-sm text-on-surface-variant">
           <p className="font-body">
-            © 2026 Shreemeet Enterprises &amp; Mahi Meet NX. All rights reserved.
+            © 2026 Shreemeet Enterprises &amp; Mahi Meet NX. All rights reserved. Third-party trademarks belong to their respective owners.
           </p>
-          <div className="flex items-center gap-gutter-md font-label">
+          <div className="flex flex-wrap items-center gap-gutter-md font-label">
             <a href="/privacy" className="hover:text-on-surface underline underline-offset-4">
               Privacy Policy
             </a>
             <a href="/terms" className="hover:text-on-surface underline underline-offset-4">
-              Terms of Service
+              Terms &amp; Conditions
+            </a>
+            <a href="/disclaimer" className="hover:text-on-surface underline underline-offset-4">
+              Disclaimer
+            </a>
+            <a href="/cookie-policy" className="hover:text-on-surface underline underline-offset-4">
+              Cookie Policy
             </a>
           </div>
         </div>
