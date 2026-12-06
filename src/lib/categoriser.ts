@@ -35,6 +35,7 @@ const KNOWN_BRANDS: { match: RegExp; name: string; slug: string }[] = [
   { match: /\bastral\b/i, name: "Astral Bathware", slug: "astral-bathware" },
   { match: /\broff\b|\btenax\b/i, name: "Roff & Tenax", slug: "roff-tenax" },
   { match: /\bbasil\s*paints?\b/i, name: "Basil Paints", slug: "basil-paints" },
+  { match: /\bbej\s*ceramic\b/i, name: "BEJ Ceramic", slug: "bej-ceramic" },
 ];
 
 function slugify(str: string): string {

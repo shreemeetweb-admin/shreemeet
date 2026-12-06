@@ -51,12 +51,12 @@ const DEFAULT_CATEGORIES: MainCategoryMeta[] = [
     name: "Tiles",
     description: "Porcelain Slabs, GVT, Moroccan & Designer Floor/Wall Tiles",
     backdropUrl: "/images/covers/tiles-cover.jpg",
-    count: 0,
-    brands: [],
+    count: 19,
+    brands: ["BEJ Ceramic"],
     subcategories: [
       { id: "sub-porcelain-slabs", slug: "porcelain-slabs", name: "Porcelain Slabs", description: "", count: 0, brands: [] },
       { id: "sub-floor-wall-tiles", slug: "floor-wall-tiles", name: "Floor & Wall Tiles", description: "", count: 0, brands: [] },
-      { id: "sub-designer-tiles", slug: "designer-moroccan-tiles", name: "Designer & Moroccan Tiles", description: "", count: 0, brands: [] },
+      { id: "sub-designer-tiles", slug: "designer-moroccan-tiles", name: "Designer & Moroccan Tiles", description: "", count: 19, brands: ["BEJ Ceramic"] },
     ],
   },
   {
